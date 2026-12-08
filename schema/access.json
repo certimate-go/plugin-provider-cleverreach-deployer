@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "cleverreach",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "clientId",
+        "valueType": "text",
+        "required": true,
+        "labelKey": "plugin.cleverreach.access.clientId"
+      },
+      {
+        "name": "clientSecret",
+        "valueType": "secret",
+        "required": true,
+        "secret": true,
+        "labelKey": "plugin.cleverreach.access.clientSecret"
+      }
+    ]
+  }
+}
