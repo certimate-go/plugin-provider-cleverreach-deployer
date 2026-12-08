@@ -1,0 +1,7 @@
+{
+  "plugin.cleverreach.name": "CleverReach",
+  "plugin.cleverreach.description": "将证书部署到 CleverReach 账号或子账号。",
+  "plugin.cleverreach.access.clientId": "OAuth 客户端 ID",
+  "plugin.cleverreach.access.clientSecret": "OAuth 客户端密钥",
+  "plugin.cleverreach.deploy.subclientId": "代理子账号客户 ID（可选）"
+}

@@ -1,0 +1,7 @@
+{
+  "plugin.cleverreach.name": "CleverReach",
+  "plugin.cleverreach.description": "Deploy a certificate to your CleverReach account or subaccount.",
+  "plugin.cleverreach.access.clientId": "OAuth client ID",
+  "plugin.cleverreach.access.clientSecret": "OAuth client secret",
+  "plugin.cleverreach.deploy.subclientId": "Agency subaccount client ID (optional)"
+}

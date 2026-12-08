@@ -1,0 +1,16 @@
+{
+  "access_provider_type": "cleverreach",
+  "binary": "cleverreach.exe",
+  "capability": "deploy",
+  "category": "website",
+  "description": "Deploy a certificate to your CleverReach account or subaccount.",
+  "display_name_key": "plugin.cleverreach.name",
+  "icon": "logo.svg",
+  "priority": 100,
+  "protocol_version": 4,
+  "provider_type": "cleverreach",
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}

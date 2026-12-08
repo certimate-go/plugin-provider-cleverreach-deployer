@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "cleverreach",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "subclientId",
+        "valueType": "text",
+        "required": false,
+        "labelKey": "plugin.cleverreach.deploy.subclientId"
+      }
+    ]
+  }
+}
