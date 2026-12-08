@@ -1,0 +1,66 @@
+{
+  "provider_type": "cleverreach",
+  "repository": "certimate-go/plugin-provider-cleverreach-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "7e42f77e53094059124db47ce98d5096d427c54f",
+  "build_run_id": "48039494146",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5825888,
+      "sha256": "c7612ba4b82cb9bda45488ed0af3be970386ce65d70a571368c381ebcaabbd75"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5470247,
+      "sha256": "2d59259cc7d4f1873451df5d6be6a221cdd561b56505f4ef1bc28b53b850b2d1"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5795327,
+      "sha256": "8326e16b71bb4ea61c5786e80c7110cb2c1f82b4e421db96fc36a87b01adaaf3"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5485092,
+      "sha256": "104e3c757f0f0ea7ed71f31371984d058d5554ab4b9f45bdfbbd68e7d07f3bc7"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5251558,
+      "sha256": "fba125ec5709802bcf31174f75b759e8cd805772b8a025d13b1d0db29d3d5e99"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5596620,
+      "sha256": "0f477681de200a5788bc179128841f00676612a8694d7f65a793c6deb63db23a"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5937864,
+      "sha256": "215eaf220bfd72bea899b5dd2b416df82aae67006498bf9227aa7c785ea43465"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5350953,
+      "sha256": "706df45e13e25698239b2ec02eb4700e09b91bd76264556094c602a25d89cafa"
+    }
+  ]
+}
